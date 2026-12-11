@@ -3,13 +3,13 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0e11,50:e5222c,100:b4f03c&height=220&section=header&text=THE%20JYM%20OF%20J&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=Simulador%20de%20gimnasio%20en%202.5D&descAlignY=60&descSize=20&animation=fadeIn" width="100%" alt="The JYM of J"/>
 
-<a href="https://paredesc-ops.github.io/the-jym-of-j/">
+<a href="https://claude.ai/artifact/Ut4CeZytYTA8LY8LrpdKX5">
   <img src="https://readme-typing-svg.demolab.com?font=Bungee&size=24&duration=2800&pause=700&color=B4F03C&center=true&vCenter=true&width=640&lines=Atiende+la+recepci%C3%B3n.;Limpia+los+ba%C3%B1os.;Repara+las+m%C3%A1quinas.;Contrata+personal+excéntrico.;Paga+al+cobrador+cada+s%C3%A1bado.;%C2%A1No+dejes+que+te+compren+el+gym!" alt="Frases del juego"/>
 </a>
 
 <br/><br/>
 
-<a href="https://paredesc-ops.github.io/the-jym-of-j/">
+<a href="https://claude.ai/artifact/Ut4CeZytYTA8LY8LrpdKX5">
   <img src="https://img.shields.io/badge/%E2%96%B6%20JUGAR%20AHORA-e5222c?style=for-the-badge&logoColor=white&labelColor=0d0e11" height="56" alt="Jugar ahora"/>
 </a>
 &nbsp;
@@ -27,8 +27,7 @@
 <img src="https://img.shields.io/badge/JavaScript-f7df1e?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/>
 <img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white" alt="Three.js"/>
 <img src="https://img.shields.io/badge/iPad-listo-b4f03c?style=flat-square&logo=apple&logoColor=white&labelColor=0d0e11" alt="Listo para iPad"/>
-<img src="https://img.shields.io/badge/Navegador-sin%20instalar-e5222c?style=flat-square&logo=googlechrome&logoColor=white&labelColor=0d0e11" alt="Se juega en el navegador"/>
-<img src="https://img.shields.io/github/last-commit/Paredesc-ops/the-jym-of-j?style=flat-square&color=b4f03c&labelColor=0d0e11&label=%C3%BAltima%20actualizaci%C3%B3n" alt="Última actualización"/>
+<img src="https://img.shields.io/badge/Hecho%20con-Claude-d97757?style=flat-square&labelColor=0d0e11" alt="Hecho con Claude"/>
 
 </div>
 
@@ -118,22 +117,15 @@ Cada **sábado** llega **Don Bruno, el cobrador**. Si no tienes la cuota semanal
 
 ---
 
-## 🚀 Jugar o publicar tu copia
+## 🚀 Jugar
 
 <div align="center">
 
-<a href="https://paredesc-ops.github.io/the-jym-of-j/">
-  <img src="https://img.shields.io/badge/%E2%96%B6%20ABRIR%20EL%20JUEGO-b4f03c?style=for-the-badge&labelColor=e5222c" height="48" alt="Abrir el juego"/>
+<a href="https://claude.ai/artifact/Ut4CeZytYTA8LY8LrpdKX5">
+  <img src="https://img.shields.io/badge/%E2%96%B6%20ABRIR%20EL%20JUEGO%20EN%20CLAUDE-b4f03c?style=for-the-badge&labelColor=e5222c" height="48" alt="Abrir el juego en Claude"/>
 </a>
 
 </div>
-
-Para publicar el juego en tu propio repositorio:
-
-1. Sube el archivo `index.html` a la raíz del repositorio.
-2. Ve a **Settings → Pages**.
-3. En **Branch** elige `main` y la carpeta `/ (root)`, y pulsa **Save**.
-4. En uno o dos minutos el juego queda en `https://TU-USUARIO.github.io/NOMBRE-DEL-REPO/`.
 
 ---
 
